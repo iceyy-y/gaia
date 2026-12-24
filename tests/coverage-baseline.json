@@ -29,13 +29,13 @@
       }
     },
     "python": {
-      "commit": "136a45d56d97fe3eebfda15fa50fc5e4abb9b76a",
-      "run_id": 50526593019,
+      "commit": "d5157e58d34295f9692a629150f79208c9e0ae6e",
+      "run_id": 51549865449,
       "areas": {
         "hub/agents/gaia/python": {
-          "percent": 58.09,
-          "lines": 8492,
-          "covered": 4933
+          "percent": 58.44,
+          "lines": 8836,
+          "covered": 5164
         },
         "src/gaia/agents": {
           "percent": 91.79,
@@ -43,9 +43,9 @@
           "covered": 47754
         },
         "src/gaia/installer": {
-          "percent": 91.46,
-          "lines": 4087,
-          "covered": 3738
+          "percent": 91.8,
+          "lines": 4230,
+          "covered": 3883
         },
         "src/gaia/llm": {
           "percent": 92.01,
@@ -53,19 +53,19 @@
           "covered": 14362
         },
         "src/gaia/other": {
-          "percent": 85.82,
-          "lines": 73509,
-          "covered": 63082
+          "percent": 86.0,
+          "lines": 74710,
+          "covered": 64253
         },
         "src/gaia/rag": {
-          "percent": 90.19,
-          "lines": 3719,
-          "covered": 3354
+          "percent": 90.67,
+          "lines": 3890,
+          "covered": 3527
         },
         "src/gaia/ui": {
-          "percent": 92.72,
-          "lines": 29905,
-          "covered": 27728
+          "percent": 92.91,
+          "lines": 31781,
+          "covered": 29529
         }
       }
     },
